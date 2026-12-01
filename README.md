@@ -1,4 +1,3 @@
-# Nykaa-E-Commerce-Product-Analysis-Using-Python
 # Nykaa E-Commerce Product Analysis Using Python
 
 Exploratory data analysis of **623 Nykaa product records**, covering pricing, customer ratings, review activity, brand performance and category mix.
